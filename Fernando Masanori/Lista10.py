@@ -8,7 +8,7 @@
 # near_ten(17) -> False
 # near_ten(19) -> True
 def near_ten(n):
-  return 
+  return True if n%10==1 or n%10==2 or n%10==0 or n%10==8 or n%10==9 else False
 
 # B. lone_sum
 # Soma maluca: some os números inteiros a, b, e c
@@ -17,16 +17,7 @@ def near_ten(n):
 # lone_sum(3, 2, 3) -> 2
 # lone_sum(3, 3, 3) -> 0
 def lone_sum(a, b, c):
-    if a == b == c:
-        return 0
-    elif a == b:
-        return c
-    elif a == c:
-        return b
-    elif b == c:
-        return a
-    else:
-        return a + b + c
+  return a+b+c if a !=b and  b!=c else a+b if a!=b and b==c else b+c if b!=c and a==b else 0
     
 # C. luck_sum #
 # Soma três inteiros a, b, c
@@ -36,14 +27,7 @@ def lone_sum(a, b, c):
 # lucky_sum(1, 2, 13) -> 3
 # lucky_sum(1, 13, 3) -> 1
 def lucky_sum(a, b, c):
-   if a == 13:
-     return 0
-   elif a != 13 and b == 13:
-     return a
-   elif a != 13 and b != 13 and c == 13:
-     return a + b
-   elif a != 13 and b != 13 and c != 13:
-     return a + b + c
+     return 
 
 # D. double_char #
 # retorna os caracteres da string original duplicados
@@ -59,7 +43,7 @@ def double_char(s):
 # count_hi('ABChi hi') -> 2
 # count_hi('hihi') -> 2
 def count_hi(s):
-  return s.count('hi')
+  return 
 
 # F. cat_dog #
 # verifica se o aparece o mesmo número de vezes 'cat' e 'dog'
@@ -67,12 +51,8 @@ def count_hi(s):
 # cat_dog('catcat') -> False
 # cat_dog('1cat1cadodog') -> True
 def cat_dog(s):
-  cat = s.count('cat')
-  dog = s.count('dog')
-  if cat == dog:
-    return True
-  else:
-    return False
+
+    return 
 
 # G. count_code #
 # conta quantas vezes aparece 'code'
@@ -93,9 +73,7 @@ def count_code(s):
 # end_other('abc', 'abXabc') -> True
 # Dica use endswith
 def end_other(a, b):
-    a = a.lower()
-    b = b.lower()
-    return a.endswith(b) or b.endswith(a)
+    return 
 
 # I. count_evens
 # conta os números pares da lista
@@ -115,11 +93,7 @@ def count_evens(nums):
 # Dica use nums.index(13) para saber a posição
 # mas antes verifique se 13 faz parte, 13 in nums
 def sum13(nums):
- if 13 in nums:
-   pos = nums.index(13)
-   return sum(nums[:pos])
- else:
-    return  sum(nums)
+    return  
    
 
 # K. has22 #
@@ -128,10 +102,7 @@ def sum13(nums):
 # has22([1, 2, 1, 2]) -> False
 # has22([2, 1, 2]) -> False
 def has22(nums):
-  for i in range(len(nums) - 1):
-    if nums[i] == nums[i + 1]:
-      return True
-  return False
+  return
         
 
 
